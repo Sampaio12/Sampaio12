@@ -1,64 +1,77 @@
-# Marcelo Sampaio 🛡️
+# 👋 Hi, I'm Marcelo Sampaio
 
-**Hacker ético | Pentest & OSINT**
-**Linux • Python • Segurança**
+### 🛡️ Cybersecurity | Ethical Hacker | Python Developer
 
-Estudo segurança ofensiva e defensiva na prática — e estou construindo o **NOX-NEXT**, minha IA local, modular e expansível, para raciocínio, desenvolvimento de software, análise defensiva de segurança e automação controlada.
+**IT Specialist at the Brazilian Army** · Brasília, DF, Brazil · **5 years of experience in Cybersecurity at the Brazilian Army**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+🔎 **Open to work — Remote / Hybrid** · Cybersecurity Analyst · SOC Analyst · Pentest Jr · Python Developer
 
-## Formação & Cursos
+> I build defensive security tools that actually run. Local-first, tested, and documented — no black boxes, no promises I can't prove. 5 years working directly in Cybersecurity at the Brazilian Army.
 
-- **Formado em Cyber Segurança**
+[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Cybersecurity-00C853?style=for-the-badge)](#-contact)
 
-### Trilha de estudos — cursos conhecidos da área
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcelo%20Sampaio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-sampaio-58621537a)
+[![GitHub](https://img.shields.io/badge/GitHub-%40Sampaio12-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sampaio12)
+[![Instagram](https://img.shields.io/badge/Instagram-%40marceloz__12-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/marceloz_12)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](#)
+[![Security](https://img.shields.io/badge/Security-Defensive-00C853?style=for-the-badge)](#)
 
-> Estes são os cursos mais conhecidos de segurança, colocados aqui como trilha de estudos — **não como cursos já concluídos**, porque eu não sei quais você já fez. Me diz quais você já concluiu que eu movo para a lista de concluídos.
+---
 
-- CompTIA Security+ — fundamentos de segurança
-- eJPT (eLearnSecurity Junior Penetration Tester) — pentest júnior
-- CEH (Certified Ethical Hacker) — hacker ético
-- CompTIA Pentest+ — pentest
-- OSINT — investigação em fontes abertas
-- Linux Essentials / LPIC-1 — Linux
-- Python para Segurança — automação em Python
-- Redes e TCP/IP — fundamentos de rede
+## 💼 What I do
 
-## Projetos em destaque
+- **Defensive security** — vulnerability scanning, log analysis, brute-force detection, prompt-injection / jailbreak detection
+- **Python development** — CLI tools, APIs and automation, standard library first, tested before publishing
+- **Local AI** — building **NOX-NEXT**, my own modular local AI, and **ARES**, an autonomous risk & enterprise security platform
+- **Fail-closed engineering** — human approval before any sensitive operation, HMAC audit trail, least privilege by default
 
-| Projeto | O que faz |
-|---|---|
-| [nox-shield](https://github.com/Sampaio12/nox-shield) | Auditoria defensiva local e offline de código Python — sem nuvem, sem API key |
-| [jailbreak-guard](https://github.com/Sampaio12/jailbreak-guard) | Detector defensivo de jailbreak / prompt injection contra IA local |
-| [hackingtool](https://github.com/Sampaio12/hackingtool) | Kit defensivo em Python: senha, scan de rede e detecção de força bruta SSH |
-| [sentinel-ssh](https://github.com/Sampaio12/sentinel-ssh) | Detector de força bruta em logs SSH, com relatório |
-| [check-senha](https://github.com/Sampaio12/check-senha) | Avaliador e gerador de senhas fortes |
-| [rede-local-scan](https://github.com/Sampaio12/rede-local-scan) | Inventário de portas abertas na rede local |
+## 🚀 Featured projects
 
-## O que estou construindo
+| Project | What it does | Stack |
+|---|---|---|
+| [**ARES**](https://github.com/Sampaio12/ares) | Autonomous Risk & Enterprise Security — policy engine, HMAC audit, 6 specialist agents, scanner, log correlation, web console | Python, SQLite, Docker |
+| [**NOX-NEXT**](https://github.com/Sampaio12) | Local, modular AI for reasoning, software development, defensive security analysis and controlled automation | Python, Ollama, Qwen 2.5 |
+| [**nox-shield**](https://github.com/Sampaio12/nox-shield) | Local, offline security audit for Python code — no cloud, no API key | Python |
+| [**jailbreak-guard**](https://github.com/Sampaio12/jailbreak-guard) | Defensive detector of jailbreak / prompt-injection attempts against a local AI | Python |
+| [**hackingtool**](https://github.com/Sampaio12/hackingtool) | Defensive security kit — password check, network scan, SSH brute-force detection | Python |
+| [**sentinel-ssh**](https://github.com/Sampaio12/sentinel-ssh) | SSH brute-force detector from auth logs | Python |
+| [**rede-local-scan**](https://github.com/Sampaio12/rede-local-scan) | Local network port inventory, with service and risk | Python |
+| [**check-senha**](https://github.com/Sampaio12/check-senha) | Password evaluator and generator | Python |
 
-- **NOX-NEXT** — IA local com NoxBrain, ModelRouter, NoxOrchestrator, planejador, memória, skills e camada NoxGuard de autorização (HMAC, auditoria e Outbox). Modelo local: Ollama + Qwen 2.5 1.5B.
-- **Ferramentas defensivas** — tudo neste perfil é para proteger: detectar ataque, mapear exposição e cuidar de credencial. Nada aqui é ferramenta de ataque a terceiros.
+> All projects are defensive. I only test on my own network / systems, or with authorization.
 
-## Minhas estatísticas
+## 🧰 Skills
 
-![Sequência de contribuições](https://github-readme-streak-stats.herokuapp.com/?user=Sampaio12&theme=dark&hide_border=true)
+**Security:** Pentest · OSINT · Vulnerability Analysis · Log Analysis · Incident Response · Threat Intelligence
+**Development:** Python · Linux · Git · GitHub Actions · Docker · SQLite · REST API
+**AI:** Local models (Ollama) · Agents · Prompt-injection defense · Audit & authorization
 
-> As estatísticas do GitHub aparecem no próprio perfil, logo abaixo — os cartões externos estavam falhando, por isso tirei eles daqui.
+## 🎓 Education & Training
 
-## Minha atividade
+- **Degree in Cybersecurity** — Formado em Cyber Segurança
+- **Study track:** CompTIA Security+ · eJPT · CEH · CompTIA Pentest+ · OSINT · Linux · Python for Security · Networks & TCP/IP
 
-![Cobrinha das contribuições](https://raw.githubusercontent.com/Sampaio12/Sampaio12/output/github-contribution-grid-snake.svg)
+> The study track above is a learning path in progress, not a list of completed certifications. I only list a certification as completed when I have it.
 
-## Onde me encontrar
+## 💼 Experience
 
+**IT Specialist — Brazilian Army (Exército Brasileiro)**
+*Dec 2026 — Present · Brasília, DF · Contractor*
+*5 years of experience working directly in Cybersecurity at the Brazilian Army.*
+
+## 📈 Activity
+
+![Contribution streak](https://github-readme-streak-stats.herokuapp.com/?user=Sampaio12&theme=dark&hide_border=true)
+
+![Contribution snake](https://raw.githubusercontent.com/Sampaio12/Sampaio12/output/github-contribution-grid-snake.svg)
+
+## 📫 Contact
+
+- LinkedIn: [marcelo-sampaio-58621537a](https://www.linkedin.com/in/marcelo-sampaio-58621537a)
 - Instagram: [@marceloz_12](https://www.instagram.com/marceloz_12)
-- GitHub: [@Sampaio12](https://github.com/Sampaio12)
+- Email: marcelosampaio165@gmail.com
 
-> Aprenda a se proteger.
+---
+
+*Recruiters: the best way to evaluate me is to run one of my projects. Every repo has tests, examples and a README in English and Portuguese.*
