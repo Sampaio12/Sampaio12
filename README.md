@@ -48,9 +48,9 @@ Estudo segurança ofensiva e defensiva na prática — e estou construindo o **N
 
 ## Minhas estatísticas
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Sampaio12&show_icons=true&theme=dark&hide_border=true)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Sampaio12&layout=compact&theme=dark&hide_border=true)
 ![Sequência de contribuições](https://github-readme-streak-stats.herokuapp.com/?user=Sampaio12&theme=dark&hide_border=true)
+
+> As estatísticas do GitHub aparecem no próprio perfil, logo abaixo — os cartões externos estavam falhando, por isso tirei eles daqui.
 
 ## Minha atividade
 
