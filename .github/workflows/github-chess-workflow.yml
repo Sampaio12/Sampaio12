@@ -1,0 +1,75 @@
+# Xadrez automático do perfil — SUBSTITUI a cobrinha de contribuições.
+#
+# Por quê trocar? O Marcelo pediu o xadrez NO PERFIL, NO LUGAR DA MINHOCA.
+# O script .github/scripts/generate_chess_profile.py (só stdlib) joga uma
+# partida COMPLETA de xadrez, IA vs IA (minimax com poda alfa-beta, depth 3,
+# motor reutilizado do projeto chess-auto-battle), e gera dois SVGs animados
+# (SMIL): claro e escuro. A seed vem da data + faixa de 6h (UTC), então cada
+# rodada joga uma partida diferente. A animação mostra o tabuleiro visto de
+# cima, lance a lance, até o xeque-mate (ou empate), com o banner do resultado
+# no fim.
+#
+# Regras de falha: se a partida não terminar dentro do limite de lances, se
+# o motor levantar erro, ou se a validação interna (posição final dos tokens
+# do SVG == tabuleiro do motor) falhar, o script sai com erro e o workflow
+# FALHA de forma visível no log — nunca publica uma partida falsa.
+#
+# Arquivos que precisam existir no repositório Sampaio12/Sampaio12:
+#   .github/workflows/chess.yml .................. este arquivo
+#   .github/scripts/generate_chess_profile.py .... o gerador (só stdlib)
+#   .github/scripts/chess.py ..................... motor (copiado de chess-auto-battle)
+#   .github/scripts/ai.py ........................ IA minimax (copiada de chess-auto-battle)
+#   README.md .................................... usa <picture> claro/escuro
+# Saída publicada na branch `output`:
+#   github-chess-profile.svg .......... variante clara
+#   github-chess-profile-dark.svg ..... variante escura
+#
+# REMOVER da migração da cobra (não são mais usados):
+#   .github/workflows/snake.yml, .github/scripts/generate_snake.py
+# (os SVGs antigos da cobra somem da branch `output` sozinhos na próxima
+# publicação, se o deploy sincronizar; se ficarem, são órfãos inofensivos —
+# o README não aponta mais para eles.)
+
+name: Gerar o xadrez automático do perfil
+
+# Só roda na branch principal — nunca em pull request, porque aí o GitHub
+# bloqueia a escrita e a publicação falha.
+on:
+  schedule:
+    - cron: "23 */6 * * *" # a cada 6h, fora da hora cheia (menos concorrência)
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  gerar-xadrez:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Jogar a partida e gerar a animação (clara e escura)
+        run: |
+          python3 .github/scripts/generate_chess_profile.py \
+            --variant light --output dist/github-chess-profile.svg
+          python3 .github/scripts/generate_chess_profile.py \
+            --variant dark --output dist/github-chess-profile-dark.svg
+          ls -la dist/
+
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
