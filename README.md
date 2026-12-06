@@ -25,7 +25,7 @@
 
 - **Defensive security** — vulnerability scanning, log analysis, brute-force detection, prompt-injection / jailbreak detection
 - **Python development** — CLI tools, APIs and automation, standard library first, tested before publishing
-- **Local AI** — building **NOX-NEXT**, my own modular local AI, and **ARES**, an autonomous risk & enterprise security platform
+- **Local AI** — building **NOX-NEXT**, my own modular local AI (a private, local project in development — not a public repository), and **ARES**, an autonomous risk & enterprise security platform
 - **Fail-closed engineering** — human approval before any sensitive operation, HMAC audit trail, least privilege by default
 
 ## 🚀 Featured projects
@@ -37,7 +37,7 @@
 | [**vuln-report-checker**](https://github.com/Sampaio12/vuln-report-checker) | Disclosure-report validator — 24 vuln classes with CWE, 0–100 scoring | Python |
 | [**openui-hardened**](https://github.com/Sampaio12/openui-hardened) | Security audit & hardening of OpenUI — 1 High + 6 Medium fixed | TypeScript |
 | [**ARES**](https://github.com/Sampaio12/ares) | Autonomous Risk & Enterprise Security — policy engine, HMAC audit, 6 specialist agents, scanner, log correlation, web console | Python, SQLite, Docker |
-| **NOX-NEXT** | Local, modular AI for reasoning, software development, defensive security analysis and controlled automation — in development | Python, Ollama, Qwen 2.5 |
+| **NOX-NEXT** *(private project in development — not a public repository)* | Local, modular AI for reasoning, software development, defensive security analysis and controlled automation — in development | Python, Ollama, Qwen 2.5 |
 | [**nox-shield**](https://github.com/Sampaio12/nox-shield) | Local, offline security audit for Python code — no cloud, no API key | Python |
 | [**jailbreak-guard**](https://github.com/Sampaio12/jailbreak-guard) | Defensive detector of jailbreak / prompt-injection attempts against a local AI | Python |
 | [**hackingtool**](https://github.com/Sampaio12/hackingtool) | Defensive security kit — password check, network scan, SSH brute-force detection | Python |
