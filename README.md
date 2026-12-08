@@ -48,6 +48,8 @@ GitHub Achievements are a goal in progress. I am pursuing them through real pull
 
 The current focus is the PR workflow, accepted answers in Discussions and earning a first 16-star repository. Nothing is claimed before it is earned.
 
+Verified baseline (December 2026): no merged pull requests yet — the branch → PR → merge workflow is being adopted now — and the best repository stands at 1 of the 16 stars needed for Starstruck.
+
 ## Contact
 
 - **GitHub:** [@Sampaio12](https://github.com/Sampaio12)
