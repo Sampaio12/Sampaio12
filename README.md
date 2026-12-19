@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.webp" alt="VOID — Cyber Security · Python · C# · Assembly" width="100%">
+</p>
+
 <div align="center">
 
 # VOID
