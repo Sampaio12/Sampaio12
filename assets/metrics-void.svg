@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Engineering metrics, verified 2026-12-21: 44 public repositories, 12 stars, 9 followers, 40+ projects delivered with tests and audit.">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00e5ff" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="900" height="260" fill="#0d1117"/>
+  <rect x="0" y="0" width="900" height="260" fill="url(#grid)"/>
+  <rect x="1" y="1" width="898" height="258" fill="none" stroke="#00e5ff" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- Corner brackets -->
+  <g stroke="#00e5ff" stroke-width="3" fill="none" stroke-linecap="square">
+    <path d="M 18 40 L 18 18 L 40 18"/>
+    <path d="M 860 18 L 882 18 L 882 40"/>
+    <path d="M 18 220 L 18 242 L 40 242"/>
+    <path d="M 860 242 L 882 242 L 882 220"/>
+  </g>
+
+  <!-- Title -->
+  <text x="40" y="58" font-family="'Courier New', Courier, monospace" font-size="25" font-weight="bold" fill="#ffffff" letter-spacing="1">ENGINEERING METRICS</text>
+  <text x="352" y="58" font-family="'Courier New', Courier, monospace" font-size="25" font-weight="bold" fill="#00e5ff" letter-spacing="1">— VERIFIED 2026-12-21</text>
+  <rect x="40" y="72" width="420" height="2" fill="url(#fade)"/>
+
+  <!-- Column dividers -->
+  <g stroke="#00e5ff" stroke-opacity="0.18" stroke-width="1">
+    <line x1="250" y1="100" x2="250" y2="205"/>
+    <line x1="465" y1="100" x2="465" y2="205"/>
+    <line x1="680" y1="100" x2="680" y2="205"/>
+  </g>
+
+  <!-- Metric 1 -->
+  <text x="142" y="162" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="54" font-weight="bold" fill="#00e5ff">44</text>
+  <text x="142" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" fill="#9fd8e8" letter-spacing="1">PUBLIC REPOS</text>
+  <text x="142" y="210" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="11" fill="#5b7a86">on GitHub</text>
+
+  <!-- Metric 2 -->
+  <text x="357" y="162" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="54" font-weight="bold" fill="#ffffff">12</text>
+  <text x="357" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" fill="#9fd8e8" letter-spacing="1">STARS</text>
+  <text x="357" y="210" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="11" fill="#5b7a86">across all repos</text>
+
+  <!-- Metric 3 -->
+  <text x="572" y="162" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="54" font-weight="bold" fill="#ffffff">9</text>
+  <text x="572" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" fill="#9fd8e8" letter-spacing="1">FOLLOWERS</text>
+  <text x="572" y="210" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="11" fill="#5b7a86">earned, never traded</text>
+
+  <!-- Metric 4 -->
+  <text x="787" y="162" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="54" font-weight="bold" fill="#00e5ff">40+</text>
+  <text x="787" y="190" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" fill="#9fd8e8" letter-spacing="1">PROJECTS SHIPPED</text>
+  <text x="787" y="210" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="11" fill="#5b7a86">tested + audited</text>
+
+  <!-- Bottom status line -->
+  <text x="40" y="240" font-family="'Courier New', Courier, monospace" font-size="12" fill="#5b7a86" letter-spacing="1">SOURCE: GITHUB PUBLIC API · STATIC SNAPSHOT · NO VANITY NUMBERS</text>
+</svg>
