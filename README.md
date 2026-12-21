@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner-void.svg" alt="Marcelo Sampaio — VOID · Cybersecurity Technologist · Defensive Security · Local AI" width="100%" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=Cybersecurity+Technologist+%7C+Defensive+Security;Building+NOX-NEXT+%E2%80%94+Local+Defensive+AI;SOC+%C2%B7+Python+%C2%B7+Linux+%C2%B7+Automation;Founder+%40+NEXUS+Digital+Systems" alt="Typing intro" />
 
 <img src="https://komarev.com/ghpvc/?username=Sampaio12&color=00e5ff&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
@@ -51,6 +53,15 @@ Defensive tooling only: log analysis, hardening checks, network scanning of my o
 
 ## `03 · FEATURED TECHNIQUES`
 
+<div align="center">
+
+| | |
+| --- | --- |
+| <a href="https://github.com/Sampaio12/veritas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=veritas&theme=tokyonight&hide_border=true" alt="VERITAS" /></a> | <a href="https://github.com/Sampaio12/ares"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=ares&theme=tokyonight&hide_border=true" alt="ARES" /></a> |
+| <a href="https://github.com/Sampaio12/taskboard-cli"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=taskboard-cli&theme=tokyonight&hide_border=true" alt="TaskBoard CLI" /></a> | <a href="https://github.com/Sampaio12/snippetvault"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=snippetvault&theme=tokyonight&hide_border=true" alt="SnippetVault" /></a> |
+
+</div>
+
 | Project | What it does |
 | --- | --- |
 | 🛡️ **[VERITAS](https://github.com/Sampaio12/veritas)** | Universal claim-verification protocol for AI agents — no claim becomes an action without a checked source |
@@ -62,11 +73,18 @@ Defensive tooling only: log analysis, hardening checks, network scanning of my o
 | ⏱️ **[CronLens](https://github.com/Sampaio12/cronlens)** | Cron expression explainer and scheduler lens |
 | 🍽️ **[Cardápio 3D](https://github.com/Sampaio12/cardapio-3d)** | 3D digital menu platform (FastAPI + PostgreSQL) |
 
-Every project ships the same way: branch → tests → independent audit → PR → human approval → merge. No exceptions.
-
 ---
 
 ## `04 · CERTIFICATION VAULT`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Fortinet-NSE_1_·_2_·_3_·_FortiGate_7.6-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet NSE 1, 2, 3 · FortiGate 7.6 Operator" />
+<img src="https://img.shields.io/badge/Cisco-Cybersecurity_·_Networking_·_Defense-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco: Introduction to Cybersecurity, Networking Basics, Network Defense, Endpoint Security" />
+<img src="https://img.shields.io/badge/AWS_Educate-Cloud_101_·_Storage-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Educate: Introduction to Cloud 101, Storage" />
+<img src="https://img.shields.io/badge/Microsoft-AI--900-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft AI-900" />
+
+</div>
 
 **Security & Networking**
 Fortinet NSE 1 · NSE 2 · NSE 3 · FortiGate 7.6 Operator · Cisco Introduction to Cybersecurity · Cisco Networking Basics · Cisco Network Defense · Cisco Endpoint Security · Hackers do Bem
@@ -76,9 +94,27 @@ AWS Educate — Introduction to Cloud 101 · AWS Educate — Storage · Microsof
 
 ---
 
-## `05 · ENGINEERING DASHBOARD`
+## `05 · VOID PROTOCOL`
+
+How every project here is engineered — no exceptions:
+
+```
+branch → tests → independent audit → pull request → human approval → merge
+```
+
+- **MUSE ELITE + MUSE ENGINEERING STANDARD** govern every delivery: nothing is "done" because it looks ready — it is implemented, integrated, tested, documented and validated with evidence.
+- **Independent audit with veto power.** The reviewer is not the author; a failed mandatory requirement blocks the release.
+- **Honest status matrix** on every delivery — `PASSOU` / `FALHOU` / `PENDENTE` / `BLOQUEADO`. Pending is never reported as approved.
+- **Protected main, always.** No direct pushes to `main` in any repository — every change arrives through a reviewed pull request.
+- **Defensive only.** Security tooling is built and run solely on my own assets or with formal authorization.
+
+---
+
+## `06 · ENGINEERING DASHBOARD`
 
 <div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Sampaio12&theme=tokyonight&no-frame=true" alt="GitHub trophies" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sampaio12&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sampaio12&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
@@ -91,7 +127,7 @@ AWS Educate — Introduction to Cloud 101 · AWS Educate — Storage · Microsof
 
 ---
 
-## `06 · CURRENT OBJECTIVES`
+## `07 · CURRENT OBJECTIVES`
 
 | Stage | Objective | Focus |
 | --- | --- | --- |
@@ -102,7 +138,15 @@ AWS Educate — Introduction to Cloud 101 · AWS Educate — Storage · Microsof
 
 ---
 
-## `07 · CONNECT`
+## `08 · WORK WITH ME`
+
+**NEXUS Digital Systems** — websites, automation and security services for small and medium businesses, delivered under the same engineering standard you see in this profile. Serving clients in **BR · US · UK · CA · NL**.
+
+The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/marcelo-sampaio-58621537a/) or the email in the Connect section below.
+
+---
+
+## `09 · CONNECT`
 
 <div align="center">
 
