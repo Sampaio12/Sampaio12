@@ -1,105 +1,161 @@
-<p align="center">
-  <img src="banner.webp" alt="VOID — Cyber Security · Python · C# · Assembly" width="100%">
-</p>
-
 <div align="center">
 
-# VOID
+<img src="assets/banner-void.svg" alt="Marcelo Sampaio — VOID · Cybersecurity Technologist · Defensive Security · Local AI" width="100%" />
 
-### Cybersecurity · SOC Analyst · Python Developer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=Cybersecurity+Technologist+%7C+Defensive+Security;Building+NOX-NEXT+%E2%80%94+Local+Defensive+AI;SOC+%C2%B7+Python+%C2%B7+Linux+%C2%B7+Automation;Founder+%40+NEXUS+Digital+Systems" alt="Typing intro" />
 
-**Brasília, Brazil — working remotely, worldwide**
-
-*Defensive security, network defense and automation — built with evidence, tested before trusted.*
+<img src="https://komarev.com/ghpvc/?username=Sampaio12&color=00e5ff&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Sampaio12?style=flat-square&color=00e5ff&labelColor=0d1117&label=FOLLOWERS" alt="GitHub followers" />
 
 </div>
 
 ---
 
-## About
+## `01 · PROFILE`
 
-Cybersecurity technologist with hands-on experience in an IT section and SOC-oriented work: network defense, endpoint security, log analysis and defensive tooling. I build **NOX-NEXT**, a local defensive AI system, and I am the author of **[Veritas](https://github.com/Sampaio12/veritas)**, an open-source pre-action claim-verification protocol for AI agents.
+|  | Attribute | Details |
+| --- | --- | --- |
+| 🕶️ | **Name** | **Marcelo Sampaio** (`@Sampaio12`) — **VOID** |
+| 🎓 | **Education** | Technologist in Cyber Security · Anhanguera (2022–2026) |
+| 🛡️ | **Current Rank** | Cybersecurity Technologist · IT Section, Brasília, Brazil |
+| 🎯 | **Mission** | Build defensive systems that run locally, respect privacy and actually ship |
+| 🌐 | **Core Focus** | SOC & Blue Team · Defensive Security · Python Automation · Local AI |
+| ⚡ | **Currently Building** | NOX-NEXT (local defensive AI) · NEXUS Digital Systems |
+| 🗣️ | **Languages** | Portuguese (native) · English (intermediate) |
 
-My rule is simple: software can propose, analyse and prepare — but sensitive actions require human approval and leave an audit trail.
-
-- 🎓 **Technologist in Cyber Security** — Anhanguera (2022–2026)
-- 🌎 Portuguese (native) · English (intermediate)
-- 🎯 Focus: defensive security, SOC operations and Python automation
-
----
-
-## Tech Stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-654FF0?style=for-the-badge&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-
-### Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-005B94?style=for-the-badge&logoColor=white)
+> *"Real security is quiet: it watches, it reasons, it protects — without ever phoning home."*
 
 ---
 
-## Certifications & Training
+## `02 · TECH ARSENAL`
 
-**Fortinet**
-- NSE 1 — Network Security Associate
-- NSE 2 — Network Security Associate
-- NSE 3 — Network Security Professional
-- FortiGate 7.6 Operator
+#### `LANGUAGES`
+<img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,bash,powershell,html,css" alt="Languages: Python, C, C++, C#, JavaScript, Bash, PowerShell, HTML, CSS" />
 
-**Cisco Networking Academy (NetAcad)**
-- Introduction to Cybersecurity
-- Networking Basics
-- Network Defense
-- Endpoint Security
+`Assembly` · `SQL` — low-level and query work across projects below.
 
-**Amazon Web Services — AWS Educate**
-- Cloud Computing 101
-- Getting Started with Storage
-- Machine Learning Foundations *(in progress)*
+#### `BACKEND & APIS`
+<img src="https://skillicons.dev/icons?i=fastapi" alt="Backend: FastAPI" />
 
-**Microsoft**
-- AI-900 — Azure AI Fundamentals *(study track)*
+FastAPI services with JWT + Argon2id, RBAC and signed webhooks (see Cardápio 3D / SaborOS work).
 
-**Hackers do Bem** (Brazilian national cybersecurity training program)
-- Completed — final score 80/100
+#### `DATABASES`
+<img src="https://skillicons.dev/icons?i=postgres,sqlite" alt="Databases: PostgreSQL, SQLite" />
+
+**PostgreSQL** is the production default (RLS, transactional integrity). **SQLite** powers the local-first tools (TaskBoard CLI, SnippetVault FTS5, StudyDeck).
+
+#### `SECURITY, SYSTEMS & WORKFLOW`
+<img src="https://skillicons.dev/icons?i=linux,windows,git,github,docker,vscode" alt="Tools: Linux, Windows, Git, GitHub, Docker, VS Code" />
+
+Defensive tooling only: log analysis, hardening checks, network scanning of my own assets, memory-safe local AI.
 
 ---
 
-## Areas of Practice
-
-- 🛡️ **SOC & Defense** — alert triage, log analysis, incident-oriented workflows
-- 🐍 **Python Automation** — defensive tooling, data validation, workflow automation
-- 🌐 **Network Security** — segmentation, firewalls (FortiGate), endpoint protection
-- 🔍 **Defensive OSINT** — open-source intelligence for security assessment, with authorization
-
----
-
-## Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-sampaio-58621537a)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sampaio12)
-
----
+## `03 · FEATURED TECHNIQUES`
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sampaio12&show_icons=true&theme=tokyonight&hide_border=true)
+| | |
+| --- | --- |
+| <a href="https://github.com/Sampaio12/veritas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=veritas&theme=tokyonight&hide_border=true" alt="VERITAS" /></a> | <a href="https://github.com/Sampaio12/ares"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=ares&theme=tokyonight&hide_border=true" alt="ARES" /></a> |
+| <a href="https://github.com/Sampaio12/taskboard-cli"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=taskboard-cli&theme=tokyonight&hide_border=true" alt="TaskBoard CLI" /></a> | <a href="https://github.com/Sampaio12/snippetvault"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=snippetvault&theme=tokyonight&hide_border=true" alt="SnippetVault" /></a> |
 
+</div>
+
+| Project | What it does |
+| --- | --- |
+| 🛡️ **[VERITAS](https://github.com/Sampaio12/veritas)** | Universal claim-verification protocol for AI agents — no claim becomes an action without a checked source |
+| ⚔️ **[ARES](https://github.com/Sampaio12/ares)** | Autonomous Risk & Enterprise Security — defensive risk analysis |
+| 🔰 **[NOX-Shield](https://github.com/Sampaio12/nox-shield)** | Local defensive shield toolkit |
+| 🗂️ **[SnippetVault](https://github.com/Sampaio12/snippetvault)** | Local snippet manager with full-text search (FTS5) |
+| 📋 **[TaskBoard CLI](https://github.com/Sampaio12/taskboard-cli)** | Local-first Kanban in the terminal (Python + SQLite) |
+| 🃏 **[StudyDeck](https://github.com/Sampaio12/studydeck)** | Flashcards with SM-2 spaced repetition, 100% local |
+| ⏱️ **[CronLens](https://github.com/Sampaio12/cronlens)** | Cron expression explainer and scheduler lens |
+| 🍽️ **[Cardápio 3D](https://github.com/Sampaio12/cardapio-3d)** | 3D digital menu platform (FastAPI + PostgreSQL) |
+
+---
+
+## `04 · CERTIFICATION VAULT`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Fortinet-NSE_1_·_2_·_3_·_FortiGate_7.6-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet NSE 1, 2, 3 · FortiGate 7.6 Operator" />
+<img src="https://img.shields.io/badge/Cisco-Cybersecurity_·_Networking_·_Defense-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco: Introduction to Cybersecurity, Networking Basics, Network Defense, Endpoint Security" />
+<img src="https://img.shields.io/badge/AWS_Educate-Cloud_101_·_Storage-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Educate: Introduction to Cloud 101, Storage" />
+<img src="https://img.shields.io/badge/Microsoft-AI--900-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft AI-900" />
+
+</div>
+
+**Security & Networking**
+Fortinet NSE 1 · NSE 2 · NSE 3 · FortiGate 7.6 Operator · Cisco Introduction to Cybersecurity · Cisco Networking Basics · Cisco Network Defense · Cisco Endpoint Security · Hackers do Bem
+
+**Cloud & AI**
+AWS Educate — Introduction to Cloud 101 · AWS Educate — Storage · Microsoft AI-900
+
+---
+
+## `05 · VOID PROTOCOL`
+
+How every project here is engineered — no exceptions:
+
+```
+branch → tests → independent audit → pull request → human approval → merge
+```
+
+- **MUSE ELITE + MUSE ENGINEERING STANDARD** govern every delivery: nothing is "done" because it looks ready — it is implemented, integrated, tested, documented and validated with evidence.
+- **Independent audit with veto power.** The reviewer is not the author; a failed mandatory requirement blocks the release.
+- **Honest status matrix** on every delivery — `PASSOU` / `FALHOU` / `PENDENTE` / `BLOQUEADO`. Pending is never reported as approved.
+- **Protected main, always.** No direct pushes to `main` in any repository — every change arrives through a reviewed pull request.
+- **Defensive only.** Security tooling is built and run solely on my own assets or with formal authorization.
+
+---
+
+## `06 · ENGINEERING DASHBOARD`
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Sampaio12&theme=tokyonight&no-frame=true" alt="GitHub trophies" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sampaio12&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sampaio12&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Sampaio12&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sampaio12&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
+
+</div>
+
+---
+
+## `07 · CURRENT OBJECTIVES`
+
+| Stage | Objective | Focus |
+| --- | --- | --- |
+| `SHIPPING` | **NOX-NEXT** | Local, modular defensive AI — reasoning, automation, zero cloud dependency |
+| `ACTIVE` | **NEXUS Digital Systems** | Websites, automation and security services for SMBs — BR · US · UK · CA · NL |
+| `ACTIVE` | **Remote Cybersecurity Career** | SOC / Blue Team roles, backed by public proof of work |
+| `NEXT` | **Open Source Presence** | Tools people actually use — growth by discovery, never by follow-trading |
+
+---
+
+## `08 · WORK WITH ME`
+
+**NEXUS Digital Systems** — websites, automation and security services for small and medium businesses, delivered under the same engineering standard you see in this profile. Serving clients in **BR · US · UK · CA · NL**.
+
+The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/marcelo-sampaio-58621537a/) or the email in the Connect section below.
+
+---
+
+## `09 · CONNECT`
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/marcelo-sampaio-58621537a/"><img src="https://img.shields.io/badge/LinkedIn-Marcelo%20Sampaio-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/Sampaio12"><img src="https://img.shields.io/badge/GitHub-Sampaio12-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:marcelosampaio165@gmail.com"><img src="https://img.shields.io/badge/Email-marcelosampaio165@gmail.com-00e5ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
+
+<div align="center">
+<sub>VOID · Brasília, Brazil · Defensive by design, local by principle.</sub>
 </div>
