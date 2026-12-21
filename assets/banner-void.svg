@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Marcelo Sampaio — VOID. Cybersecurity Technologist, Defensive Security, Local AI.">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00e5ff" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="280" fill="#0d1117"/>
+  <rect x="0" y="0" width="1200" height="280" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="278" fill="none" stroke="#00e5ff" stroke-opacity="0.35" stroke-width="2"/>
+  <g stroke="#00e5ff" stroke-width="3" fill="none" stroke-linecap="square">
+    <path d="M 24 52 L 24 24 L 52 24"/>
+    <path d="M 1148 24 L 1176 24 L 1176 52"/>
+    <path d="M 24 228 L 24 256 L 52 256"/>
+    <path d="M 1148 256 L 1176 256 L 1176 228"/>
+  </g>
+  <g stroke="#00e5ff" stroke-opacity="0.4" stroke-width="1.5" fill="none">
+    <path d="M 880 60 L 980 60 L 1010 90 L 1120 90"/>
+    <path d="M 900 220 L 1000 220 L 1030 190 L 1140 190"/>
+    <path d="M 940 140 L 1060 140 L 1090 110"/>
+  </g>
+  <g fill="#00e5ff" fill-opacity="0.7">
+    <circle cx="880" cy="60" r="4"/>
+    <circle cx="1120" cy="90" r="4"/>
+    <circle cx="900" cy="220" r="4"/>
+    <circle cx="1140" cy="190" r="4"/>
+    <circle cx="940" cy="140" r="4"/>
+    <circle cx="1090" cy="110" r="4"/>
+  </g>
+  <g transform="translate(118,52)">
+    <path d="M 88 0 L 160 24 L 160 92 C 160 140 128 168 88 184 C 48 168 16 140 16 92 L 16 24 Z" fill="#0d1117" stroke="#00e5ff" stroke-width="4"/>
+    <path d="M 88 16 L 144 34 L 144 92 C 144 130 120 152 88 166 C 56 152 32 130 32 92 L 32 34 Z" fill="none" stroke="#00e5ff" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="88" cy="86" r="14" fill="none" stroke="#00e5ff" stroke-width="3"/>
+    <circle cx="88" cy="86" r="4" fill="#00e5ff"/>
+    <g stroke="#00e5ff" stroke-width="2.5">
+      <line x1="88" y1="72" x2="88" y2="46"/>
+      <line x1="100" y1="94" x2="122" y2="110"/>
+      <line x1="76" y1="94" x2="54" y2="110"/>
+    </g>
+    <g fill="#00e5ff">
+      <circle cx="88" cy="42" r="4"/>
+      <circle cx="126" cy="113" r="4"/>
+      <circle cx="50" cy="113" r="4"/>
+    </g>
+  </g>
+  <rect x="330" y="118" width="420" height="2" fill="url(#fade)"/>
+  <text x="330" y="108" font-family="'Courier New', Courier, monospace" font-size="52" font-weight="bold" fill="#ffffff" letter-spacing="2">MARCELO SAMPAIO</text>
+  <text x="862" y="108" font-family="'Courier New', Courier, monospace" font-size="52" font-weight="bold" fill="#00e5ff" letter-spacing="2">— VOID</text>
+  <text x="330" y="152" font-family="'Courier New', Courier, monospace" font-size="21" fill="#9fd8e8" letter-spacing="1">Cybersecurity Technologist · Defensive Security · Local AI</text>
+  <g font-family="'Courier New', Courier, monospace" font-size="15" fill="#00e5ff">
+    <text x="330" y="196">[ SOC · BLUE TEAM ]</text>
+    <text x="540" y="196">[ PYTHON · LINUX ]</text>
+    <text x="742" y="196">[ NOX-NEXT ]</text>
+    <text x="888" y="196">[ BRASÍLIA · BR ]</text>
+  </g>
+  <text x="330" y="238" font-family="'Courier New', Courier, monospace" font-size="14" fill="#5b7a86" letter-spacing="1">DEFENSIVE BY DESIGN · LOCAL BY PRINCIPLE · NOTHING SHIPS WITHOUT EVIDENCE</text>
+</svg>
