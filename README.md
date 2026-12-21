@@ -108,6 +108,11 @@ Fortinet NSE 1 · NSE 2 · NSE 3 · FortiGate 7.6 Operator · Cisco Introduction
 **Cloud & AI**
 AWS Educate — Introduction to Cloud 101 · AWS Educate — Storage · Microsoft AI-900
 
+**Job Simulations (Forage)**
+Mastercard — Cybersecurity Job Simulation (Forage, Dec 2026) · Deloitte — Cyber Job Simulation (Forage, Dec 2026)
+
+<sub>Job simulations are hands-on workplace simulations completed on Forage — practical experience, listed separately from the exam-based certifications above.</sub>
+
 ---
 
 ## `05 · VOID PROTOCOL`
