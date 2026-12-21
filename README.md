@@ -49,6 +49,22 @@ FastAPI services with JWT + Argon2id, RBAC and signed webhooks (see Cardápio 3D
 
 Defensive tooling only: log analysis, hardening checks, network scanning of my own assets, memory-safe local AI.
 
+#### `CYBERSECURITY ARSENAL`
+
+Network Defense · Endpoint Security · SOC Operations · SIEM/EDR (concepts) · Log Analysis · OSINT · Hardening · Threat Awareness
+
+Backed by real certifications: Cisco Network Defense and Endpoint Security, Fortinet NSE 1–3 and Hackers do Bem — plus defensive security work shipped in the projects below.
+
+#### `IT OPERATIONS`
+
+Network Administration · IT Support · Infrastructure · Systems Administration
+
+Five years in a Brazilian Army IT section — internet services, security, programming, support and networks, every day.
+
+#### `CURRENTLY TRAINING`
+
+**In training — being studied now, not yet mastered:** C# (Balta) · JavaScript Essentials, C and C++ (Cisco NetAcad) · HTML5, CSS3 and SQL (IFRS)
+
 ---
 
 ## `03 · FEATURED TECHNIQUES`
@@ -114,16 +130,13 @@ branch → tests → independent audit → pull request → human approval → m
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sampaio12&theme=tokyonight&no-frame=true" alt="GitHub trophies" />
+<img src="assets/metrics-void.svg" alt="Engineering metrics — verified 2026-12-21: 44 public repositories, 12 stars, 9 followers, 40+ projects shipped with tests and audit" width="100%" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sampaio12&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sampaio12&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Sampaio12&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sampaio12&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
+<img src="assets/langs-void.svg" alt="Language footprint across 44 public repositories — Python primary, working stack: C#, JavaScript, C, C++, SQL, Bash, Assembly" width="100%" />
 
 </div>
+
+<sub>Static, self-hosted cards — generated from the GitHub public API and versioned in this repository. No third-party stat widgets, no broken images.</sub>
 
 ---
 
