@@ -80,7 +80,7 @@ Five years in a Brazilian Army IT section — internet services, security, progr
 
 | Project | What it does |
 | --- | --- |
-| 🛡️ **[VERITAS](https://github.com/Sampaio12/veritas)** | Universal claim-verification protocol for AI agents — no claim becomes an action without a checked source |
+| 🛡️ **[VERITAS](https://github.com/Sampaio12/veritas)** | Universal claim-verification protocol for AI agents — no claim becomes an action without a checked source 
 | ⚔️ **[ARES](https://github.com/Sampaio12/ares)** | Autonomous Risk & Enterprise Security — defensive risk analysis |
 | 🔰 **[NOX-Shield](https://github.com/Sampaio12/nox-shield)** | Local defensive shield toolkit |
 | 🗂️ **[SnippetVault](https://github.com/Sampaio12/snippetvault)** | Local snippet manager with full-text search (FTS5) |
@@ -123,7 +123,7 @@ How every project here is engineered — no exceptions:
 branch → tests → independent audit → pull request → human approval → merge
 ```
 
-- **MUSE ELITE + MUSE ENGINEERING STANDARD** govern every delivery: nothing is "done" because it looks ready — it is implemented, integrated, tested, documented and validated with evidence.
+- **VOID ELITE + VOID ENGINEERING STANDARD** govern every delivery: nothing is "done" because it looks ready — it is implemented, integrated, tested, documented and validated with evidence.
 - **Independent audit with veto power.** The reviewer is not the author; a failed mandatory requirement blocks the release.
 - **Honest status matrix** on every delivery — `PASSOU` / `FALHOU` / `PENDENTE` / `BLOQUEADO`. Pending is never reported as approved.
 - **Protected main, always.** No direct pushes to `main` in any repository — every change arrives through a reviewed pull request.
