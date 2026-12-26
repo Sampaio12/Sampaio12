@@ -156,6 +156,23 @@ branch → tests → independent audit → pull request → human approval → m
 
 ---
 
+## `07.5 · OPEN SOURCE CONTRIBUTIONS`
+
+I welcome focused collaboration on defensive security, Python engineering, local-first tools, testing, and documentation.
+
+**How I contribute**
+- Reproduce an issue before proposing a fix.
+- Follow the project's contribution guide and existing conventions.
+- Include regression tests for behavior changes.
+- Document what was tested and what remains unverified.
+- Respect maintainers' decisions and avoid duplicate or unsolicited changes.
+
+**Have a concrete issue to work on?** Open a discussion or issue in the relevant repository, or reach out through [LinkedIn](https://www.linkedin.com/in/marcelo-sampaio-58621537a/).
+
+I list external contributions here only after they are publicly submitted, with direct links to the issue or pull request. No inflated contribution counts or claims of accepted work before maintainers review it.
+
+---
+
 ## `08 · WORK WITH ME`
 
 **NEXUS Digital Systems** — websites, automation and security services for small and medium businesses, delivered under the same engineering standard you see in this profile. Serving clients in **BR · US · UK · CA · NL**.
