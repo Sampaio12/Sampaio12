@@ -9,6 +9,17 @@
 
 </div>
 
+## FOLLOW THE BUILD
+
+I build practical, local-first software across defensive cybersecurity, AI reliability and developer productivity. Follow **[@Sampaio12](https://github.com/Sampaio12?tab=follow)** if you want to track the work as it ships.
+
+**Start here:**
+- [VERITAS](https://github.com/Sampaio12/veritas) — a claim-verification protocol and evidence log for AI workflows.
+- [ARES](https://github.com/Sampaio12/ares) — a local-first defensive security platform with human approval and an auditable execution trail.
+- [TaskBoard CLI](https://github.com/Sampaio12/taskboard-cli) — an offline Kanban board in your terminal, built with Python and SQLite.
+
+**What you can expect:** working demos, reproducible tests, transparent limitations, release notes and focused open-source contributions. If one of these tools is useful, try it, open an issue with your feedback, and follow the profile to see what changes next.
+
 ---
 
 ## `01 · PROFILE`
