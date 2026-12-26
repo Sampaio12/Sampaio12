@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=Cybersecurity+Technologist+%7C+Defensive+Security;Building+NOX-NEXT+%E2%80%94+Local+Defensive+AI;SOC+%C2%B7+Python+%C2%B7+Linux+%C2%B7+Automation;Founder+%40+NEXUS+Digital+Systems" alt="Typing intro" />
 
 <img src="https://komarev.com/ghpvc/?username=Sampaio12&color=00e5ff&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Sampaio12?style=flat-square&color=00e5ff&labelColor=0d1117&label=FOLLOWERS" alt="GitHub followers" />
+<a href="https://github.com/Sampaio12?tab=followers"><img src="https://img.shields.io/github/followers/Sampaio12?style=flat-square&color=00e5ff&labelColor=0d1117&label=FOLLOWERS" alt="Follow Sampaio12 on GitHub" /></a>
 
 </div>
 
@@ -135,7 +135,7 @@ branch → tests → independent audit → pull request → human approval → m
 
 <div align="center">
 
-<img src="assets/metrics-void.svg" alt="Engineering metrics — verified 2026-12-21: 44 public repositories, 12 stars, 9 followers, 40+ projects shipped with tests and audit" width="100%" />
+<img src="assets/metrics-void.svg" alt="Historical engineering dashboard snapshot; live follower count is shown by the GitHub followers badge at the top of this profile." width="100%" />
 
 <img src="assets/langs-void.svg" alt="Language footprint across 44 public repositories — Python primary, working stack: C#, JavaScript, C, C++, SQL, Bash, Assembly" width="100%" />
 
