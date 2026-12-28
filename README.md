@@ -77,21 +77,13 @@ Backed by real certifications: Cisco Network Defense and Endpoint Security, Fort
 <img src="https://skillicons.dev/icons?i=bash,powershell" alt="Security scripting: Bash, PowerShell" />
 
 #### `PENETRATION TESTING & WEB SECURITY`
-<img src="https://img.shields.io/badge/-Kali_Linux-0d1117?style=flat-square&logo=kalilinux&logoColor=00e676" alt="Kali Linux" />
-<img src="https://img.shields.io/badge/-Metasploit-0d1117?style=flat-square&logo=metasploit&logoColor=00e676" alt="Metasploit" />
-<img src="https://img.shields.io/badge/-Burp_Suite-0d1117?style=flat-square&logo=burpsuite&logoColor=00e676" alt="Burp Suite" />
-<img src="https://img.shields.io/badge/-OWASP-0d1117?style=flat-square&logo=owasp&logoColor=00e676" alt="OWASP" />
+<img src="assets/cyber-pentest.svg" alt="Penetration testing and web security: Kali Linux, Metasploit, Burp Suite, OWASP" />
 
 #### `NETWORK SECURITY`
-<img src="https://img.shields.io/badge/-Nmap-0d1117?style=flat-square" alt="Nmap" />
-<img src="https://img.shields.io/badge/-Wireshark-0d1117?style=flat-square&logo=wireshark&logoColor=00e676" alt="Wireshark" />
-<img src="https://img.shields.io/badge/-Suricata-0d1117?style=flat-square" alt="Suricata" />
-<img src="https://img.shields.io/badge/-Snort-0d1117?style=flat-square&logo=snort&logoColor=00e676" alt="Snort" />
+<img src="assets/cyber-network.svg" alt="Network security: Nmap, Wireshark, Suricata, Snort" />
 
 #### `DIGITAL FORENSICS & INCIDENT RESPONSE`
-<img src="https://img.shields.io/badge/-Autopsy-0d1117?style=flat-square" alt="Autopsy" />
-<img src="https://img.shields.io/badge/-Volatility-0d1117?style=flat-square" alt="Volatility" />
-<img src="https://img.shields.io/badge/-YARA-0d1117?style=flat-square" alt="YARA" />
+<img src="assets/cyber-forensics.svg" alt="Digital forensics and incident response: Autopsy, Volatility, YARA" />
 
 #### `INFRASTRUCTURE & SECURITY ENGINEERING`
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,docker" alt="Infrastructure and security engineering: Linux, Ubuntu, Git, Docker" />
@@ -112,8 +104,8 @@ Builder of **NOX-NEXT** — a local, modular defensive AI. Agent systems enginee
 
 | | |
 | --- | --- |
-| <a href="https://github.com/Sampaio12/veritas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=veritas&theme=tokyonight&hide_border=true" alt="VERITAS" /></a> | <a href="https://github.com/Sampaio12/ares"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=ares&theme=tokyonight&hide_border=true" alt="ARES" /></a> |
-| <a href="https://github.com/Sampaio12/taskboard-cli"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=taskboard-cli&theme=tokyonight&hide_border=true" alt="TaskBoard CLI" /></a> | <a href="https://github.com/Sampaio12/snippetvault"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampaio12&repo=snippetvault&theme=tokyonight&hide_border=true" alt="SnippetVault" /></a> |
+| <a href="https://github.com/Sampaio12/veritas"><img src="assets/pin-veritas.svg" alt="VERITAS" /></a> | <a href="https://github.com/Sampaio12/ares"><img src="assets/pin-ares.svg" alt="ARES" /></a> |
+| <a href="https://github.com/Sampaio12/taskboard-cli"><img src="assets/pin-taskboard.svg" alt="TaskBoard CLI" /></a> | <a href="https://github.com/Sampaio12/snippetvault"><img src="assets/pin-snippetvault.svg" alt="SnippetVault" /></a> |
 
 </div>
 
