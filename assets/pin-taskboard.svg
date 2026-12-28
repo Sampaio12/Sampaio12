@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120">
+  <rect width="400" height="120" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="20" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#00e676">Sampaio12 / taskboard-cli</text>
+  <text x="20" y="60" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Local-first Kanban in the terminal —</text>
+  <text x="20" y="78" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Python + SQLite, zero cloud dependency</text>
+  <circle cx="26" cy="100" r="6" fill="#3572A5"/>
+  <text x="40" y="104" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#8b949e">Python</text>
+</svg>
