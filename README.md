@@ -67,7 +67,38 @@ Five years in a Brazilian Army IT section — internet services, security, progr
 
 ---
 
-## `03 · FEATURED TECHNIQUES`
+## `03 · CYBERSECURITY ARSENAL`
+
+> *"Focused on cybersecurity, ethical security research, penetration testing, network defense, digital forensics, vulnerability assessment and security automation."*
+>
+> *All security research and testing activities are conducted in authorized environments.*
+
+#### `PROGRAMMING & SECURITY SCRIPTING`
+<img src="https://skillicons.dev/icons?i=python,bash,powershell,c" alt="Programming and security scripting: Python, Bash, PowerShell, C" />
+
+#### `PENETRATION TESTING & WEB SECURITY`
+<img src="https://img.shields.io/badge/-Kali_Linux-0d1117?style=flat-square&logo=kalilinux&logoColor=00e5ff" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/-Metasploit-0d1117?style=flat-square&logo=metasploit&logoColor=00e5ff" alt="Metasploit" />
+<img src="https://img.shields.io/badge/-Burp_Suite-0d1117?style=flat-square&logo=burpsuite&logoColor=00e5ff" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/-OWASP-0d1117?style=flat-square&logo=owasp&logoColor=00e5ff" alt="OWASP" />
+
+#### `NETWORK SECURITY`
+<img src="https://img.shields.io/badge/-Nmap-0d1117?style=flat-square" alt="Nmap" />
+<img src="https://img.shields.io/badge/-Wireshark-0d1117?style=flat-square&logo=wireshark&logoColor=00e5ff" alt="Wireshark" />
+<img src="https://img.shields.io/badge/-Suricata-0d1117?style=flat-square" alt="Suricata" />
+<img src="https://img.shields.io/badge/-Snort-0d1117?style=flat-square&logo=snort&logoColor=00e5ff" alt="Snort" />
+
+#### `DIGITAL FORENSICS & INCIDENT RESPONSE`
+<img src="https://img.shields.io/badge/-Autopsy-0d1117?style=flat-square" alt="Autopsy" />
+<img src="https://img.shields.io/badge/-Volatility-0d1117?style=flat-square" alt="Volatility" />
+<img src="https://img.shields.io/badge/-YARA-0d1117?style=flat-square" alt="YARA" />
+
+#### `INFRASTRUCTURE & SECURITY ENGINEERING`
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,git,docker" alt="Infrastructure and security engineering: Linux, Ubuntu, Git, Docker" />
+
+---
+
+## `04 · FEATURED TECHNIQUES`
 
 <div align="center">
 
@@ -80,7 +111,7 @@ Five years in a Brazilian Army IT section — internet services, security, progr
 
 | Project | What it does |
 | --- | --- |
-| 🛡️ **[VERITAS](https://github.com/Sampaio12/veritas)** | Universal claim-verification protocol for AI agents — no claim becomes an action without a checked source 
+| 🛡️ **[VERITAS](https://github.com/Sampaio12/veritas)** | Universal claim-verification protocol for AI agents — no claim becomes an action without a checked source |
 | ⚔️ **[ARES](https://github.com/Sampaio12/ares)** | Autonomous Risk & Enterprise Security — defensive risk analysis |
 | 🔰 **[NOX-Shield](https://github.com/Sampaio12/nox-shield)** | Local defensive shield toolkit |
 | 🗂️ **[SnippetVault](https://github.com/Sampaio12/snippetvault)** | Local snippet manager with full-text search (FTS5) |
@@ -91,7 +122,7 @@ Five years in a Brazilian Army IT section — internet services, security, progr
 
 ---
 
-## `04 · CERTIFICATION VAULT`
+## `05 · CERTIFICATION VAULT`
 
 <div align="center">
 
@@ -115,7 +146,7 @@ Mastercard — Cybersecurity Job Simulation (Forage, Dec 2026) · Deloitte — C
 
 ---
 
-## `05 · VOID PROTOCOL`
+## `06 · VOID PROTOCOL`
 
 How every project here is engineered — no exceptions:
 
@@ -131,7 +162,7 @@ branch → tests → independent audit → pull request → human approval → m
 
 ---
 
-## `06 · ENGINEERING DASHBOARD`
+## `07 · ENGINEERING DASHBOARD`
 
 <div align="center">
 
@@ -145,7 +176,7 @@ branch → tests → independent audit → pull request → human approval → m
 
 ---
 
-## `07 · CURRENT OBJECTIVES`
+## `08 · CURRENT OBJECTIVES`
 
 | Stage | Objective | Focus |
 | --- | --- | --- |
@@ -156,7 +187,7 @@ branch → tests → independent audit → pull request → human approval → m
 
 ---
 
-## `07.5 · OPEN SOURCE CONTRIBUTIONS`
+## `08.5 · OPEN SOURCE CONTRIBUTIONS`
 
 I welcome focused collaboration on defensive security, Python engineering, local-first tools, testing, and documentation.
 
@@ -173,7 +204,7 @@ I list external contributions here only after they are publicly submitted, with 
 
 ---
 
-## `08 · WORK WITH ME`
+## `09 · WORK WITH ME`
 
 **NEXUS Digital Systems** — websites, automation and security services for small and medium businesses, delivered under the same engineering standard you see in this profile. Serving clients in **BR · US · UK · CA · NL**.
 
@@ -181,7 +212,7 @@ The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/marcelo-sa
 
 ---
 
-## `09 · CONNECT`
+## `10 · CONNECT`
 
 <div align="center">
 
