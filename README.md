@@ -1,153 +1,133 @@
-<!--
-  Profile README — Sampaio12
-  Keep claims evidence-based. Update project status and skills as they evolve.
--->
+<!-- Profile README for Sampaio12. Claims are intentionally evidence-based. -->
 
 <p align="center">
-  <img src="profile-banner.svg" alt="Marcelo Sampaio — Software Engineering and Cybersecurity" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Sampaio12">
-    <img src="https://img.shields.io/badge/GitHub-Sampaio12-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Sampaio12" />
-  </a>
-  <a href="https://www.python.org/">
-    <img src="https://img.shields.io/badge/Python-Development-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python development" />
-  </a>
-  <a href="https://owasp.org/">
-    <img src="https://img.shields.io/badge/Security-Defensive%20by%20design-168A66?style=for-the-badge&logo=owasp&logoColor=white" alt="Defensive security" />
-  </a>
+  <img src="profile-banner.svg" alt="Marcelo Sampaio | Software Engineering and Cybersecurity" width="100%" />
 </p>
 
 <h1 align="center">Marcelo Sampaio</h1>
 <p align="center">
-  <strong>Software Development · Defensive Cybersecurity · Systems Engineering</strong><br/>
-  Designing useful software, building dependable systems, and making security practical.
+  <strong>SOFTWARE ENGINEERING · DEFENSIVE CYBERSECURITY · SYSTEMS</strong><br/>
+  <sub>Building practical software. Engineering safer systems. Learning through evidence.</sub>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marcelo-sampaio-58621537a/">LinkedIn</a> ·
-  <a href="https://dev.to/sampaio12">DEV Community</a> ·
-  <a href="mailto:marcelosampaio165@gmail.com">Email</a> ·
-  <a href="https://github.com/Sampaio12?tab=repositories">Repositories</a>
+  <a href="https://github.com/Sampaio12?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-172b3a?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/></a>
+  <a href="https://github.com/Sampaio12?tab=followers"><img src="https://img.shields.io/github/followers/Sampaio12?style=for-the-badge&logo=github&label=Follow&color=168a66" alt="GitHub followers"/></a>
+  <a href="https://github.com/Sampaio12"><img src="https://img.shields.io/badge/Open%20to-Technical%20Connections-2563eb?style=for-the-badge" alt="Open to technical connections"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sampaio12">GitHub</a> ·
+  <a href="https://github.com/Sampaio12?tab=repositories">Portfolio</a> ·
+  <a href="https://github.com/Sampaio12?tab=projects">Projects</a>
 </p>
 
 ---
 
-## About
+## Profile
 
-I am an independent software developer focused on **Python, defensive security, automation, and local-first applications**. I enjoy turning operational problems into practical tools: software that is understandable, testable, documented, and designed with security in mind.
+I am an independent developer from Brazil focused on **Python software, defensive cybersecurity, automation, and dependable local-first systems**.
 
-My work spans application development, security tooling, system automation, and small-business software. I value engineering discipline over impressive claims: clear scope, explicit assumptions, repeatable tests, useful documentation, and evidence for important decisions.
+I build tools and applications that solve practical problems. My interests include secure software design, security analysis, system administration, network fundamentals, and engineering workflows that make software easier to test, understand, and maintain.
 
-- **Based in Brazil** · Portuguese (native) · English (intermediate)
-- **Primary language:** Python
-- **Current interests:** application security, security operations, Linux/Windows administration, and reliable software architecture
-- **Professional interests:** software development, security support, SOC / Blue Team, infrastructure, and Python automation
+I believe strong engineering is demonstrated through working code, transparent documentation, repeatable tests, and honest technical claims — not through a long list of buzzwords.
 
-## Featured work
+<p align="center">
+  <img src="engineering-pillars.svg" alt="Four engineering pillars: software, security, infrastructure and automation" width="100%" />
+</p>
 
-A selection of projects that shows the kind of problems I work on. Each repository contains its own scope, implementation details, and usage instructions.
+## Selected projects
 
-| Project | Focus | What it demonstrates |
+These projects represent different parts of my work. Visit each repository for its source code, documentation, scope, and current implementation status.
+
+### Security engineering
+
+| Project | Focus | Highlights |
 |---|---|---|
-| [ARES](https://github.com/Sampaio12/ares) | Defensive security platform | Policy-gated operations, human approval, HMAC-SHA256 audit trails, log analysis, static checks, CLI and local console. |
-| [NOX-Shield](https://github.com/Sampaio12/nox-shield) | Python security auditing | Local static checks for common code risks, explainable findings, report generation, and a review-first workflow. |
-| [Veritas](https://github.com/Sampaio12/veritas) | Evidence verification | A structured protocol for checking claims against sources before they support actions or decisions. |
-| [Sentinel-SSH](https://github.com/Sampaio12/sentinel-ssh) | Security monitoring | Defensive analysis of SSH authentication logs and suspicious login patterns. |
-| [Vulnerability Report Checker](https://github.com/Sampaio12/vuln-report-checker) | Security reporting | Validation and scoring of vulnerability reports, including evidence, impact, remediation, and authorization scope. |
-| [FormForge](https://github.com/Sampaio12/formforge) | Software engineering | Local form and survey engine with strict validation, atomic storage, backups, statistics, and safe exports. |
-| [SaborOS](https://github.com/Sampaio12/saboros) + [ServeJá](https://github.com/Sampaio12/serveja) | Business software | Restaurant operations and waiter workflows, with local data, offline-first queueing, and idempotent synchronization. Both are under active development. |
+| [ARES](https://github.com/Sampaio12/ares) | Defensive security platform | Local-first analysis, policy-gated sensitive operations, human approval, HMAC-SHA256 audit trail, log analysis and a local console. |
+| [NOX-Shield](https://github.com/Sampaio12/nox-shield) | Python code security | Offline static checks for common code risks, explainable findings and review-first reporting. |
+| [Sentinel-SSH](https://github.com/Sampaio12/sentinel-ssh) | Log-based detection | Defensive analysis of SSH authentication logs and suspicious login patterns. |
+| [Vulnerability Report Checker](https://github.com/Sampaio12/vuln-report-checker) | Disclosure quality | Checks report completeness, reproducibility, authorisation evidence and scope before submission. |
+| [Veritas](https://github.com/Sampaio12/veritas) | Evidence verification | A structured process for checking claims against sources before they support decisions or actions. |
+
+### Software & automation
+
+| Project | Focus | Highlights |
+|---|---|---|
+| [FormForge](https://github.com/Sampaio12/formforge) | Local forms and surveys | Validated forms, atomic storage, backups, statistics and safe exports using Python's standard library. |
+| [SaborOS](https://github.com/Sampaio12/saboros) | Restaurant operations | Local-first management software for restaurant workflows. Under active development. |
+| [ServeJá](https://github.com/Sampaio12/serveja) | Waiter workflows | Companion workflow for restaurant service, designed around local operation and resilient synchronisation. Under active development. |
+| [NOX NEXT](https://github.com/Sampaio12/nox-next-evolved) | Local AI & automation | Exploration of a local-first assistant and controlled automation architecture. Check the repository for current status. |
 
 ## Technical toolkit
 
-These badges represent technologies connected to my projects and learning path; they are not claims of expert-level mastery.
+The technologies below reflect tools connected to my projects and current learning. Their presence does not imply expert-level proficiency in every item.
 
 **Languages & scripting**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,bash,powershell,sqlite&theme=dark" alt="Python, JavaScript, TypeScript, HTML, CSS, Bash, PowerShell and SQLite"/>
+</p>
 
-**Security foundations & tooling**
+**Systems & development**
 
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Network%20Security-Nmap-2C6D9A?style=flat-square)
-![MITRE ATT&CK](https://img.shields.io/badge/Framework-MITRE%20ATT%26CK-7B61A8?style=flat-square)
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode,docker&theme=dark" alt="Linux, Windows, Git, GitHub, VS Code and Docker"/>
+</p>
 
-**Systems & engineering**
+**Security knowledge & tools**
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-**Areas I work on and continue to develop**
-
-- Python application development, command-line tools, and automation
-- Defensive security, secure coding, and vulnerability assessment
-- Authentication, authorization, auditability, and least-privilege design
-- Linux and Windows environments, networking fundamentals, and log analysis
-- Local-first architecture, data integrity, backups, and offline workflows
-- Testing, troubleshooting, technical documentation, and code review
+<p>
+  <a href="https://owasp.org/"><img src="https://img.shields.io/badge/OWASP-Application%20Security-111827?style=flat-square&logo=owasp&logoColor=white" alt="OWASP"/></a>
+  <a href="https://attack.mitre.org/"><img src="https://img.shields.io/badge/MITRE-ATT%26CK-5965a8?style=flat-square" alt="MITRE ATT&CK"/></a>
+  <a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark"/></a>
+  <a href="https://nmap.org/"><img src="https://img.shields.io/badge/Nmap-Network%20Discovery-2C6D9A?style=flat-square" alt="Nmap"/></a>
+  <a href="https://www.kali.org/"><img src="https://img.shields.io/badge/Kali-Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux"/></a>
+</p>
 
 ## Engineering principles
 
-The principles below guide how I design and improve projects:
+- **Secure by design:** validate inputs, minimise permissions, and protect sensitive operations.
+- **Fail safely:** reject sensitive actions when authorisation, integrity, or validation is missing.
+- **Human accountability:** automation can assist and prepare; critical actions require clear authorisation.
+- **Evidence over assumptions:** distinguish tested behaviour from planned work and document limitations.
+- **Maintainability:** favour readable code, focused components, predictable interfaces, and useful tests.
+- **Privacy and control:** use local processing where appropriate and avoid unnecessary data exposure.
 
-1. **Security by design** — minimize permissions, validate inputs, and make sensitive operations explicit.
-2. **Fail safely** — when authorization or validation is missing, refuse the sensitive action.
-3. **Human accountability** — automation can assist, but critical actions need clear authorization.
-4. **Evidence over assumptions** — document what was tested and distinguish verified behavior from planned work.
-5. **Maintainability** — prefer readable code, small components, predictable interfaces, and useful documentation.
-6. **Privacy and control** — use local processing where it makes sense and avoid unnecessary data exposure.
+Security research and testing are limited to systems I own, controlled labs, or targets covered by explicit authorisation.
 
-For security research, I work only in owned environments, labs, or scopes where explicit authorization has been granted.
-
-## How I approach a project
+## My engineering workflow
 
 ```text
-Understand the problem
-        ↓
-Define scope, risks, and acceptance criteria
-        ↓
-Design the architecture
-        ↓
-Implement in small, reviewable changes
-        ↓
-Run tests and security checks
-        ↓
-Review evidence, document limitations
-        ↓
-Release only what has been validated
+01  Understand the problem and define scope
+02  Identify risks and acceptance criteria
+03  Design the smallest maintainable solution
+04  Implement in reviewable changes
+05  Test functionality, failure paths and security controls
+06  Document evidence, limitations and usage
+07  Release only what has been validated
 ```
 
-## Currently learning and exploring
+## Current learning path
 
 - Secure software development and application security
-- SOC workflows, log analysis, and incident response fundamentals
-- Network security and system hardening
+- Linux and Windows administration
+- Networking, traffic analysis, and system hardening
+- Security monitoring, log analysis, and incident response
 - Cloud security and DevSecOps foundations
-- Better test automation, architecture, and technical communication
+- Test automation, architecture, and technical communication
 
-## Let's connect
+## Collaboration
 
-I am interested in opportunities and collaborations involving **software development, Python automation, defensive cybersecurity, security operations, and infrastructure**.
+I am interested in connecting with developers, security practitioners, and teams working on **Python, software engineering, defensive cybersecurity, automation, and infrastructure**.
 
-- **LinkedIn:** [marcelo-sampaio](https://www.linkedin.com/in/marcelo-sampaio-58621537a/)
-- **DEV:** [@sampaio12](https://dev.to/sampaio12)
-- **Email:** [marcelosampaio165@gmail.com](mailto:marcelosampaio165@gmail.com)
-- **GitHub:** [@Sampaio12](https://github.com/Sampaio12)
+- Browse my [repositories](https://github.com/Sampaio12?tab=repositories).
+- Review my [pinned projects](https://github.com/Sampaio12).
+- Open a [GitHub discussion or issue](https://github.com/Sampaio12) in the relevant project for technical collaboration.
 
 ---
 
 <p align="center">
-  <sub>Build with purpose. Secure by design. Improve with evidence.</sub>
+  <strong>Build with purpose. Secure by design. Improve with evidence.</strong><br/>
+  <sub>Thanks for visiting my work.</sub>
 </p>
