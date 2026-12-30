@@ -61,7 +61,7 @@ A selection of projects that shows the kind of problems I work on. Each reposito
 
 ## Technical toolkit
 
-I prefer to show the technologies connected to my actual projects and learning path rather than claim expertise in every tool.
+These badges represent technologies connected to my projects and learning path; they are not claims of expert-level mastery.
 
 **Languages & scripting**
 
@@ -73,12 +73,11 @@ I prefer to show the technologies connected to my actual projects and learning p
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Security & investigation**
+**Security foundations & tooling**
 
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Network%20Security-Nmap-2C6D9A?style=flat-square)
-![Wazuh](https://img.shields.io/badge/Security%20Monitoring-Wazuh-4A90E2?style=flat-square)
 ![MITRE ATT&CK](https://img.shields.io/badge/Framework-MITRE%20ATT%26CK-7B61A8?style=flat-square)
 
 **Systems & engineering**
